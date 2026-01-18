@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنشاء حساب - منصة تعليمية مصرية</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>منصة تعليمية مصرية</h1>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="قائمة التنقل">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="login.html">تسجيل الدخول</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="auth-page">
+        <div class="container">
+            <div class="auth-container">
+                <div class="auth-card">
+                    <h2>إنشاء حساب جديد</h2>
+                    <p class="auth-subtitle">انضم إلينا وابدأ رحلتك التعليمية</p>
+                    
+                    <form id="registerForm" class="auth-form">
+                        <div class="form-group">
+                            <label for="fullName">الاسم الكامل</label>
+                            <input type="text" id="fullName" name="fullName" required placeholder="أدخل اسمك الكامل">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني</label>
+                            <input type="email" id="email" name="email" required placeholder="أدخل بريدك الإلكتروني">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="gradeLevel">الصف الدراسي</label>
+                            <select id="gradeLevel" name="gradeLevel" required>
+                                <option value="">اختر الصف الدراسي</option>
+                                <optgroup label="المرحلة الإعدادية">
+                                    <option value="أولى إعدادي">أولى إعدادي</option>
+                                    <option value="تانية إعدادي">تانية إعدادي</option>
+                                    <option value="تالتة إعدادي">تالتة إعدادي</option>
+                                </optgroup>
+                                <optgroup label="المرحلة الثانوية">
+                                    <option value="أولى ثانوي">أولى ثانوي</option>
+                                    <option value="تانية ثانوي">تانية ثانوي</option>
+                                    <option value="تالتة ثانوي">تالتة ثانوي</option>
+                                </optgroup>
+                                <optgroup label="أخرى">
+                                    <option value="ولي أمر">ولي أمر</option>
+                                    <option value="مدرس">مدرس</option>
+                                </optgroup>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="password">كلمة المرور</label>
+                            <input type="password" id="password" name="password" required placeholder="أدخل كلمة المرور (8 أحرف على الأقل)">
+                            <small class="form-hint">يجب أن تكون كلمة المرور 8 أحرف على الأقل</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="confirmPassword">تأكيد كلمة المرور</label>
+                            <input type="password" id="confirmPassword" name="confirmPassword" required placeholder="أعد إدخال كلمة المرور">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="terms" required>
+                                <span>أوافق على <a href="#">الشروط والأحكام</a></span>
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">إنشاء الحساب</button>
+                    </form>
+                    
+                    <div class="auth-footer">
+                        <p>لديك حساب بالفعل؟ <a href="login.html">سجل الدخول</a></p>
+                    </div>
+                    
+                    <div id="registerMessage" class="message"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>منصة تعليمية مصرية</h3>
+                    <p>منصة متخصصة في شرح مناهج إعدادي وثانوي عام.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الصفحة الرئيسية</a></li>
+                        <li><a href="login.html">تسجيل الدخول</a></li>
+                        <li><a href="register.html">إنشاء حساب</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 منصة تعليمية مصرية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script src="js/nav.js"></script>
+    <script src="js/security.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الملف الشخصي - منصة تعليمية مصرية</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>منصة تعليمية مصرية</h1>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="قائمة التنقل">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="dashboard.html">لوحة التحكم</a></li>
+                    <li><a href="subscription.html">الاشتراكات</a></li>
+                    <li><a href="profile.html" class="active">الملف الشخصي</a></li>
+                    <li><a href="#" id="logoutBtn" class="btn-logout">تسجيل الخروج</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="profile-page">
+        <div class="container">
+            <div class="profile-header">
+                <div class="profile-avatar">
+                    <div class="avatar-circle" id="avatarCircle">
+                        <span id="avatarInitials">م</span>
+                        <img id="profileImage" style="display: none; width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+                    </div>
+                    <button type="button" class="btn btn-secondary btn-sm" id="changeAvatarBtn">تغيير الصورة</button>
+                    <input type="file" id="avatarInput" accept="image/*" style="display: none;">
+                </div>
+                <div class="profile-info">
+                    <h2 id="profileName">اسم المستخدم</h2>
+                    <p id="profileEmail">البريد الإلكتروني</p>
+                    <p class="member-since">عضو منذ: <span id="memberSince"></span></p>
+                </div>
+            </div>
+
+            <!-- Statistics Section -->
+            <div class="profile-stats">
+                <div class="stat-card">
+                    <div class="stat-icon">📚</div>
+                    <div class="stat-info">
+                        <h3 class="counter" data-target="24">0</h3>
+                        <p>الدورات المسجلة</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">✅</div>
+                    <div class="stat-info">
+                        <h3 class="counter" data-target="156">0</h3>
+                        <p>الدروس المكتملة</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🏆</div>
+                    <div class="stat-info">
+                        <h3 class="counter" data-target="18">0</h3>
+                        <p>الإنجازات</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⏱️</div>
+                    <div class="stat-info">
+                        <h3 class="counter" data-target="85">0</h3>
+                        <p>ساعة دراسية</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-tabs">
+                <button class="tab-btn active" data-tab="info">المعلومات الشخصية</button>
+                <button class="tab-btn" data-tab="courses">دوراتي</button>
+                <button class="tab-btn" data-tab="watch-history">سجل المشاهدة</button>
+                <button class="tab-btn" data-tab="exam-history">سجل الامتحانات</button>
+                <button class="tab-btn" data-tab="achievements">الإنجازات</button>
+                <button class="tab-btn" data-tab="settings">الإعدادات</button>
+            </div>
+
+            <div class="tab-content active" id="info">
+                <div class="profile-card">
+                    <h3>المعلومات الشخصية</h3>
+                    <form id="profileForm" class="profile-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName">الاسم الكامل</label>
+                                <input type="text" id="fullName" name="fullName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">البريد الإلكتروني</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">رقم الهاتف</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            <div class="form-group">
+                                <label for="birthDate">تاريخ الميلاد</label>
+                                <input type="date" id="birthDate" name="birthDate">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="bio">نبذة عني</label>
+                            <textarea id="bio" name="bio" rows="4" placeholder="اكتب نبذة عنك..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">حفظ التغييرات</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="tab-content" id="courses">
+                <div class="profile-card">
+                    <h3>دوراتي</h3>
+                    <div class="courses-list" id="profileCourses">
+                        <!-- سيتم ملؤها بواسطة JavaScript -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="watch-history">
+                <div class="profile-card">
+                    <h3>سجل المشاهدة</h3>
+                    <div class="watch-history-list" id="watchHistoryList">
+                        <!-- سيتم ملؤها بواسطة JavaScript -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="exam-history">
+                <div class="profile-card">
+                    <h3>سجل الامتحانات</h3>
+                    <div class="exam-history-list" id="examHistoryList">
+                        <!-- سيتم ملؤها بواسطة JavaScript -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="achievements">
+                <div class="profile-card">
+                    <h3>الإنجازات</h3>
+                    <div class="achievements-grid" id="achievementsList">
+                        <!-- سيتم ملؤها بواسطة JavaScript -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="settings">
+                <div class="profile-card">
+                    <h3>الإعدادات</h3>
+                    <form id="settingsForm" class="profile-form">
+                        <div class="form-group">
+                            <h4>تغيير كلمة المرور</h4>
+                            <div class="form-group">
+                                <label for="currentPassword">كلمة المرور الحالية</label>
+                                <input type="password" id="currentPassword" name="currentPassword">
+                            </div>
+                            <div class="form-group">
+                                <label for="newPassword">كلمة المرور الجديدة</label>
+                                <input type="password" id="newPassword" name="newPassword">
+                            </div>
+                            <div class="form-group">
+                                <label for="confirmNewPassword">تأكيد كلمة المرور الجديدة</label>
+                                <input type="password" id="confirmNewPassword" name="confirmNewPassword">
+                            </div>
+                            <button type="submit" class="btn btn-primary">تغيير كلمة المرور</button>
+                        </div>
+                    </form>
+                    <div class="danger-zone">
+                        <h4>منطقة الخطر</h4>
+                        <p>حذف الحساب بشكل دائم</p>
+                        <button class="btn btn-danger" id="deleteAccountBtn">حذف الحساب</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="profileMessage" class="message"></div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>منصة تعليمية مصرية</h3>
+                    <p>منصة متخصصة في شرح مناهج إعدادي وثانوي عام.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الصفحة الرئيسية</a></li>
+                        <li><a href="dashboard.html">لوحة التحكم</a></li>
+                        <li><a href="profile.html">الملف الشخصي</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 منصة تعليمية مصرية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/nav.js"></script>
+    <script src="js/security.js"></script>
+    <script src="js/dark-mode.js"></script>
+    <script src="js/profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل الدورة - منصة تعليمية مصرية</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>منصة تعليمية مصرية</h1>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="قائمة التنقل">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="dashboard.html">لوحة التحكم</a></li>
+                    <li><a href="profile.html">الملف الشخصي</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="course-page">
+        <div class="container">
+            <div class="course-header" id="courseHeader">
+                <!-- سيتم ملؤها بواسطة JavaScript -->
+            </div>
+
+            <div class="course-content">
+                <div class="course-main">
+                    <div class="course-tabs">
+                        <button class="tab-btn active" data-tab="overview">نظرة عامة</button>
+                        <button class="tab-btn" data-tab="curriculum">المنهج</button>
+                        <button class="tab-btn" data-tab="reviews">التقييمات</button>
+                    </div>
+
+                    <div class="tab-content active" id="overview">
+                        <h3>عن الدورة</h3>
+                        <div id="courseDescription"></div>
+                    </div>
+
+                    <div class="tab-content" id="curriculum">
+                        <h3>محتوى الدورة</h3>
+                        <div class="lessons-list" id="lessonsList">
+                            <!-- سيتم ملؤها بواسطة JavaScript -->
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="reviews">
+                        <h3>تقييمات الطلاب</h3>
+                        <div id="courseReviews">
+                            <!-- سيتم ملؤها بواسطة JavaScript -->
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="course-sidebar">
+                    <div class="course-card-sidebar">
+                        <div class="course-image-sidebar" id="courseImageSidebar"></div>
+                        <div class="course-info-sidebar">
+                            <div class="course-price" id="coursePrice"></div>
+                            <button class="btn btn-primary btn-block" id="enrollBtn">التسجيل في الدورة</button>
+                            <div class="course-meta">
+                                <div class="meta-item">
+                                    <span class="meta-label">المدة:</span>
+                                    <span class="meta-value" id="courseDuration"></span>
+                                </div>
+                                <div class="meta-item">
+                                    <span class="meta-label">المستوى:</span>
+                                    <span class="meta-value" id="courseLevel"></span>
+                                </div>
+                                <div class="meta-item">
+                                    <span class="meta-label">الطلاب:</span>
+                                    <span class="meta-value" id="courseStudents"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>منصة تعليمية مصرية</h3>
+                    <p>منصة متخصصة في شرح مناهج إعدادي وثانوي عام.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الصفحة الرئيسية</a></li>
+                        <li><a href="dashboard.html">لوحة التحكم</a></li>
+                        <li><a href="profile.html">الملف الشخصي</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 منصة تعليمية مصرية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/nav.js"></script>
+    <script src="js/security.js"></script>
+</body>
+</html>
+

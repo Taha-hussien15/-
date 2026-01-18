@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دروس المادة - منصة تعليمية مصرية</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>منصة تعليمية مصرية</h1>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="قائمة التنقل">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="dashboard.html">لوحة التحكم</a></li>
+                    <li><a href="subjects.html">الصفوف والمواد</a></li>
+                    <li><a href="profile.html">الملف الشخصي</a></li>
+                    <li><a href="#" id="logoutBtn" class="btn-logout">تسجيل الخروج</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="subject-lessons-page">
+        <div class="container">
+            <nav class="breadcrumb-nav">
+                <a href="subjects.html">الصفوف</a>
+                <span>/</span>
+                <a href="grade-subjects.html" id="gradeLink">الصف</a>
+                <span>/</span>
+                <span id="subjectName">المادة</span>
+            </nav>
+
+            <div class="page-header">
+                <h1 id="subjectTitle">دروس المادة</h1>
+                <div class="subject-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="subjectProgressBar"></div>
+                    </div>
+                    <span id="progressText">0% مكتمل</span>
+                </div>
+            </div>
+
+            <div class="lessons-list" id="lessonsList">
+                <!-- سيتم ملؤها بواسطة JavaScript -->
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>منصة تعليمية مصرية</h3>
+                    <p>منصة متخصصة في شرح مناهج إعدادي وثانوي عام.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الصفحة الرئيسية</a></li>
+                        <li><a href="dashboard.html">لوحة التحكم</a></li>
+                        <li><a href="subjects.html">الصفوف والمواد</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 منصة تعليمية مصرية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/lessons.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/nav.js"></script>
+    <script src="js/security.js"></script>
+</body>
+</html>
+

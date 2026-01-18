@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدرس - منصة تعليمية مصرية</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>منصة تعليمية مصرية</h1>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="قائمة التنقل">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="dashboard.html">لوحة التحكم</a></li>
+                    <li><a href="profile.html">الملف الشخصي</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="lesson-page">
+        <div class="container">
+            <div class="lesson-layout">
+                <aside class="lesson-sidebar">
+                    <div class="lesson-sidebar-header">
+                        <h3 id="courseTitle">اسم الدورة</h3>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="courseProgress"></div>
+                        </div>
+                        <span class="progress-text" id="progressText">0% مكتمل</span>
+                    </div>
+                    <div class="lessons-sidebar-list" id="lessonsSidebar">
+                        <!-- سيتم ملؤها بواسطة JavaScript -->
+                    </div>
+                </aside>
+
+                <div class="lesson-main">
+                    <div class="lesson-header">
+                        <nav class="breadcrumb">
+                            <a href="dashboard.html">لوحة التحكم</a>
+                            <span>/</span>
+                            <a href="#" id="courseLink">الدورة</a>
+                            <span>/</span>
+                            <span id="lessonTitle">الدرس</span>
+                        </nav>
+                        <div class="lesson-actions">
+                            <button class="btn btn-secondary" id="prevLesson">السابق</button>
+                            <button class="btn btn-primary" id="nextLesson">التالي</button>
+                        </div>
+                    </div>
+
+                    <div class="lesson-content">
+                        <h1 id="currentLessonTitle">عنوان الدرس</h1>
+                        
+                        <div class="video-container" id="videoContainer">
+                            <!-- سيتم ملؤها بواسطة JavaScript -->
+                        </div>
+
+                        <div class="lesson-description" id="lessonDescription">
+                            <!-- سيتم ملؤها بواسطة JavaScript -->
+                        </div>
+
+                        <div class="lesson-resources" id="lessonResources">
+                            <!-- سيتم ملؤها بواسطة JavaScript -->
+                        </div>
+
+                        <div class="lesson-complete">
+                            <button class="btn btn-success btn-block" id="completeLessonBtn">
+                                ✓ تم إكمال الدرس
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>منصة تعليمية مصرية</h3>
+                    <p>منصة متخصصة في شرح مناهج إعدادي وثانوي عام.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الصفحة الرئيسية</a></li>
+                        <li><a href="dashboard.html">لوحة التحكم</a></li>
+                        <li><a href="profile.html">الملف الشخصي</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 منصة تعليمية مصرية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/video.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/nav.js"></script>
+    <script src="js/security.js"></script>
+</body>
+</html>
+

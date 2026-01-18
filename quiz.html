@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الاختبار - منصة تعليمية مصرية</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>منصة تعليمية مصرية</h1>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="قائمة التنقل">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="dashboard.html">لوحة التحكم</a></li>
+                    <li><a href="profile.html">الملف الشخصي</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="quiz-page">
+        <div class="container">
+            <div class="quiz-container">
+                <div class="quiz-header">
+                    <h2 id="quizTitle">عنوان الاختبار</h2>
+                    <div class="quiz-info">
+                        <span id="quizTime">⏱️ الوقت المتبقي: <span id="timer">00:00</span></span>
+                        <span id="quizProgress">السؤال 1 من 10</span>
+                    </div>
+                </div>
+
+                <div class="quiz-content" id="quizContent">
+                    <div class="question-card" id="questionCard">
+                        <!-- سيتم ملؤها بواسطة JavaScript -->
+                    </div>
+                </div>
+
+                <div class="quiz-navigation">
+                    <button class="btn btn-secondary" id="prevQuestion" disabled>السابق</button>
+                    <button class="btn btn-primary" id="nextQuestion">التالي</button>
+                    <button class="btn btn-success" id="submitQuiz" style="display: none;">إنهاء الاختبار</button>
+                </div>
+
+                <div class="quiz-results" id="quizResults" style="display: none;">
+                    <div class="results-card">
+                        <h2>نتائج الاختبار</h2>
+                        <div class="score-circle">
+                            <div class="score-value" id="finalScore">0%</div>
+                            <div class="score-label">درجتك</div>
+                        </div>
+                        <div class="results-details">
+                            <div class="result-item">
+                                <span>الإجابات الصحيحة:</span>
+                                <span id="correctAnswers">0</span>
+                            </div>
+                            <div class="result-item">
+                                <span>الإجابات الخاطئة:</span>
+                                <span id="wrongAnswers">0</span>
+                            </div>
+                            <div class="result-item">
+                                <span>الوقت المستغرق:</span>
+                                <span id="timeTaken">0 دقيقة</span>
+                            </div>
+                        </div>
+                        <div class="results-actions">
+                            <button class="btn btn-primary" id="reviewQuiz">مراجعة الإجابات</button>
+                            <a href="dashboard.html" class="btn btn-secondary">العودة للوحة التحكم</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>منصة تعليمية مصرية</h3>
+                    <p>منصة متخصصة في شرح مناهج إعدادي وثانوي عام.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الصفحة الرئيسية</a></li>
+                        <li><a href="dashboard.html">لوحة التحكم</a></li>
+                        <li><a href="profile.html">الملف الشخصي</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 منصة تعليمية مصرية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/quiz.js"></script>
+    <script src="js/nav.js"></script>
+    <script src="js/security.js"></script>
+</body>
+</html>
+
